@@ -62,6 +62,18 @@ Every simulation in this repository strictly obeys **Zero-PEC real-world modelin
 ### 4.2 Stage 2 — Gerber-Synced Real 1 oz ($0.035\text{ mm}$) Copper Verification (`LBand_FINAL_SOTA_SYNC_35um.cst`)
 Includes exact $0.035\text{ mm}$ copper thickness, $\pm 76.5\text{ mm}$ bottom Nylon standoffs, and $\pm 38.0\text{ mm}$ top Radiator Nylon standoffs:
 
+<p align="center">
+  <img src="Plots/fig1_s11_s22.png" alt="S11 and S22 Return Loss vs Frequency" width="820"/>
+</p>
+
+<p align="center">
+  <img src="Plots/fig2_gain_ar.png" alt="RHCP Gain and Axial Ratio vs Frequency" width="820"/>
+</p>
+
+<p align="center">
+  <img src="Plots/fig3_3d_radiation_pattern.png" alt="3D RHCP Radiation Pattern at 1.615 GHz" width="760"/>
+</p>
+
 | Frequency (GHz) | Target Service | $S_{11}$ / $S_{22}$ (dB) | Core RHCP Gain (dBic) | Core Axial Ratio (dB) | XPD (dB) | F/B Ratio (dB) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | **1.520** | Inmarsat | **-13.13 / -11.47** | **8.92** | **0.14** | **42.12** | **22.63** |
