@@ -1,4 +1,4 @@
-# FREKDAL — Open-Source L-Band (1.52–1.71 GHz) Ultra-Low-Profile AMC RHCP Satellite Antenna
+# L-Band (1.52–1.71 GHz) Ultra-Low-Profile AMC RHCP Satellite Antenna
 
 <p align="center">
   <img src="FREKDAL%20anten%20prototipi_%20mikrodalga%20laboratuvar%C4%B1.png" alt="FREKDAL L-Band AMC RHCP Antenna Prototype" width="850"/>
