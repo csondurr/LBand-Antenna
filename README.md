@@ -1,10 +1,6 @@
 # L-Band (1.52–1.71 GHz) Ultra-Low-Profile AMC RHCP Satellite Antenna
 
 <p align="center">
-  <img src="FREKDAL%20anten%20prototipi_%20mikrodalga%20laboratuvar%C4%B1.png" alt="FREKDAL L-Band AMC RHCP Antenna Prototype" width="850"/>
-</p>
-
-<p align="center">
   <strong>Zero PEC • 100% Real Lossy FR-4 • Real 1 oz Annealed Copper • 4 Standard 2-Layer PCBs • 9.99 dBic Core / 8.66 dBic System Peak Gain</strong>
 </p>
 
@@ -158,7 +154,6 @@ Detailed step-by-step assembly and **VNA + Spinning-Linear Axial Ratio measureme
 ```text
 LBand-Antenna/
 ├── README.md
-├── FREKDAL anten prototipi_ mikrodalga laboratuvarı.png
 ├── FREKDAL_BOM_Montaj_ve_VNA_Test.txt
 ├── CST_Models/
 │   ├── LBand_AMC_UnitCell.cst          # Verified AMC unit cell (f0 = 1.626 GHz, 32.4% FBW)
