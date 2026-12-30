@@ -1,0 +1,34 @@
+{
+   "execution": {
+      "classname": "SMAPowerByEmagHPCFrame",
+      "libname": "SMAPowerByEmagUI"
+   },
+   "inputVariables": [
+      {
+         "name": "p_cell",
+         "type": "float",
+         "value": 26.5
+      },
+      {
+         "name": "w_patch",
+         "type": "float",
+         "value": 25.44
+      },
+      {
+         "name": "h_air",
+         "type": "float",
+         "value": 9.0
+      },
+      {
+         "name": "h_amc_sub",
+         "type": "float",
+         "value": 0.6
+      },
+      {
+         "name": "t_cu",
+         "type": "float",
+         "value": 0.035
+      }
+   ],
+   "outputVariables": []
+}

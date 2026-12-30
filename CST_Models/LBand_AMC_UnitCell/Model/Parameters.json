@@ -1,0 +1,35 @@
+{
+    "parameters": [
+        {
+            "descr": "AMC unit cell period (mm)",
+            "expr": "26.5",
+            "name": "p_cell",
+            "value": "26.5"
+        },
+        {
+            "descr": "AMC square patch width (mm)",
+            "expr": "25.44",
+            "name": "w_patch",
+            "value": "25.44"
+        },
+        {
+            "descr": "AMC air cavity height (mm)",
+            "expr": "9",
+            "name": "h_air",
+            "value": "9"
+        },
+        {
+            "descr": "AMC FR4 substrate thickness (mm)",
+            "expr": "0.6",
+            "name": "h_amc_sub",
+            "value": "0.6"
+        },
+        {
+            "descr": "Copper thickness 1 oz (mm)",
+            "expr": "0.035",
+            "name": "t_cu",
+            "value": "0.035"
+        }
+    ],
+    "version": 1
+}

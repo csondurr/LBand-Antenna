@@ -1,0 +1,48 @@
+@VERSION
+8
+@START
+port1
+-g_feed/2
+0.0
+h_air + h_amc_sub + t_cu + h_rad_air + h_rad_sub + t_cu/2
+g_feed/2
+0.0
+h_air + h_amc_sub + t_cu + h_rad_air + h_rad_sub + t_cu/2
+50.0
+0
+0
+0
+-1
+0
+17.452500000000001
+1
+0
+17.452500000000001
+0
+0
+0
+1
+@END
+@START
+port2
+0.0
+-g_feed/2
+h_air + h_amc_sub + t_cu + h_rad_air - t_cu/2
+0.0
+g_feed/2
+h_air + h_amc_sub + t_cu + h_rad_air - t_cu/2
+50.0
+0
+0
+0
+0
+-1
+16.6175
+0
+1
+16.6175
+0
+0
+0
+1
+@END

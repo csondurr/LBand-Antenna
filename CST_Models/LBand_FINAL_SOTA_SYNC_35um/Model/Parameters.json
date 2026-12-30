@@ -1,0 +1,100 @@
+{
+    "parameters": [
+        {
+            "expr": "168.0",
+            "name": "L_ant",
+            "value": "168.0"
+        },
+        {
+            "expr": "164.0",
+            "name": "L_amc_pcb",
+            "value": "164.0"
+        },
+        {
+            "expr": "26.5",
+            "name": "p_cell",
+            "value": "26.5"
+        },
+        {
+            "expr": "25.44",
+            "name": "w_patch",
+            "value": "25.44"
+        },
+        {
+            "expr": "1.0",
+            "name": "h_gnd_sub",
+            "value": "1.0"
+        },
+        {
+            "expr": "9.0",
+            "name": "h_air",
+            "value": "9.0"
+        },
+        {
+            "expr": "0.8",
+            "name": "h_amc_sub",
+            "value": "0.8"
+        },
+        {
+            "expr": "6.8",
+            "name": "h_rad_air",
+            "value": "6.8"
+        },
+        {
+            "expr": "0.8",
+            "name": "h_rad_sub",
+            "value": "0.8"
+        },
+        {
+            "expr": "0.035",
+            "name": "t_cu",
+            "value": "0.035"
+        },
+        {
+            "expr": "18.0",
+            "name": "h_wall",
+            "value": "18.0"
+        },
+        {
+            "expr": "0.8",
+            "name": "t_wall_fr4",
+            "value": "0.8"
+        },
+        {
+            "expr": "34.2",
+            "name": "L_dip",
+            "value": "34.2"
+        },
+        {
+            "expr": "4.2",
+            "name": "W_dip_in",
+            "value": "4.2"
+        },
+        {
+            "expr": "26.0",
+            "name": "W_dip_out",
+            "value": "26.0"
+        },
+        {
+            "expr": "2.0",
+            "name": "g_feed",
+            "value": "2.0"
+        },
+        {
+            "expr": "76.5",
+            "name": "pos_st",
+            "value": "76.5"
+        },
+        {
+            "expr": "38.0",
+            "name": "pos_st_rad",
+            "value": "38.0"
+        },
+        {
+            "expr": "2.5",
+            "name": "r_st",
+            "value": "2.5"
+        }
+    ],
+    "version": 1
+}

@@ -1,0 +1,78 @@
+================================================================================
+FREKDAL — L-BAND (1.52–1.71 GHz) SOTA AMC RHCP UYDU ANTENİ
+ÜRETİM BOM, ADIM ADIM MONTAJ & VNA ÖLÇÜM PROSEDÜRÜ
+================================================================================
+
+1. MALZEME LİSTESİ (BOM)
+--------------------------------------------------------------------------------
+[PCB'ler — JLCPCB / PCBWay, 2 Katman, Standart FR-4, 1 oz Bakır, Silkscreen: FREKDAL]
+  1x  01_Bottom_Feed_PCB_JLCPCB.zip      168.0 x 168.0 mm | 1.0 mm FR-4
+  1x  02_AMC_Metasurface_PCB_JLCPCB.zip  164.0 x 164.0 mm | 0.8 mm FR-4
+  1x  03_Radiator_PCB_JLCPCB.zip          88.4 x  88.4 mm | 0.8 mm FR-4
+  4x  04_Cavity_Wall_PCB_JLCPCB.zip      168.0 x  18.0 mm | 0.8 mm FR-4
+
+[RF Komponentler (01_Bottom_Feed_PCB alt yüz B.Cu üzerine lehimlenir)]
+  1x  TTM/Anaren X3C14F1-03S             90-deg 3 dB Hibrit Kuplör (1.2–1.7 GHz, 5.08x3.18 mm / 0.200x0.125", <0.25 dB)
+  2x  Johanson 1720BL15B0050 (veya 1600BL15B050) 1:1 RF Balun (0805 6-pin: Pin1=Unbal, Pin2/5=GND, Pin3/4=Diff Out, Pin6=NC)
+      Not: 1720BL15B0050 1.50–1.95 GHz aralığını (1.71 GHz dahil) tam kapsar.
+  1x  50 Ohm %1 0805 SMD Direnç          İzolasyon yükü (ör. Vishay CRCW080549R9FKEA)
+  1x  Dikey 4-Pin SMA Dişi Konnektör     50 Ohm PCB-mount (ör. Amphenol 132134 / 2.54 mm pitch)
+
+[Mekanik & Besleme Bağlantısı (ASLA METAL VİDA KULLANILMAZ!)]
+  4x  M3 x 9.0 mm Naylon (PA66) Aralayıcı   Alt Toprak PCB <-> AMC PCB (±76.5 mm)
+  4x  M3 x 6.8 mm Naylon (PA66) Aralayıcı   AMC PCB <-> Radyatör PCB (±38.0 mm)
+  16x M3 Naylon (PA66) Vida / Somun         (±76.5 mm ve ±38.0 mm delikler için)
+  4x  22–25 mm uzunluğunda 0.5–0.6 mm gümüş/kalay kaplı bakır tel (veya 2x ince 100 Ohm bükümlü çift)
+      -> 2 adet X-dipol diferansiyel bağlantısı (+X / -X, F.Cu üst yüze ~18.4 mm dikey mesafe)
+      -> 2 adet Y-dipol diferansiyel bağlantısı (+Y / -Y, B.Cu alt yüze ~17.6 mm dikey mesafe)
+
+--------------------------------------------------------------------------------
+2. 4 DİFERANSİYEL BESLEME BAĞLANTISININ MONTAJ YÖNTEMİ (KRİTİK!)
+--------------------------------------------------------------------------------
+01_Bottom_Feed_PCB üzerinde merkezde 4 adet izole geçiş deliği vardır:
+  - X-Dipol (0° kanalı, Sol Balun B.Cu görünümü):
+      (-2.5, -1.2) = Pin 4 (Bal-) -> +X kolu (F.Cu)
+      (-2.5, +1.2) = Pin 3 (Bal+) -> -X kolu (F.Cu)
+  - Y-Dipol (-90° kanalı, Sağ Balun 180° döndürülmüş B.Cu görünümü):
+      (+2.5, +1.2) = Pin 4 (Bal-) -> +Y kolu (B.Cu)
+      (+2.5, -1.2) = Pin 3 (Bal+) -> -Y kolu (B.Cu)
+    (Not: Her iki kanalda da Pin 4 -> +kol, Pin 3 -> -kol bağlandığı için bağıl 0° / -90° RHCP fazı korunur.)
+
+Montaj Adımları:
+  1. Önce 01_Bottom_Feed_PCB alt yüzüne (B.Cu) TTM/Anaren X3C14F1-03S, 2x Johanson
+     1720BL15B0050, 0805 50 Ohm direnç ve 4-pin SMA konnektörü lehimleyin.
+     (Hibritin merkez GND padinin F.Cu GND'ye temiz lehimlendiğinden emin olun.)
+  2. 4 adet 22–25 mm'lik izole (PTFE kılıflı veya emaye) 0.5 mm bakır teli (2 bükümlü çift)
+     01_Bottom_Feed_PCB'deki 4 diferansiyel pad'e ((-2.5, ±1.2) ve (+2.5, ±1.2)) lehimleyip
+     F.Cu yüzünden yukarı dik çıkarın.
+  3. 4 adet 04_Cavity_Wall_PCB şeridini 01_Bottom_Feed_PCB'nin 4 dış kenarına
+     (F.Cu açık bakır lehim şeridine) dik oturtup sürekli lehim dikişiyle sabitleyin.
+  4. 4 köşeye (±76.5 mm) M3 x 9.0 mm Naylon aralayıcıları takın.
+  5. 02_AMC_Metasurface_PCB kartını 4 diferansiyel teli merkezdeki 4 delikten geçirerek
+     9.0 mm aralayıcıların üzerine oturtun ve M3 Naylon vidalarla sabitleyin.
+  6. AMC PCB'deki ±38.0 mm deliklere 4 adet M3 x 6.8 mm Naylon aralayıcıyı takın.
+  7. 03_Radiator_PCB kartını 6.8 mm aralayıcıların üzerine oturtun (RHCP POLARİTE KİLİDİ):
+     - Y-Dipol (B.Cu, alt yüz): (+2.5, +1.2) [Pin 4] telini +Y koluna, (+2.5, -1.2) [Pin 3] telini -Y koluna lehimleyin.
+     - X-Dipol (F.Cu, üst yüz): (-2.5, -1.2) [Pin 4] telini +X koluna, (-2.5, +1.2) [Pin 3] telini -X koluna lehimleyin.
+     (Dikey geçiş mesafesi alt yüz için ~17.6 mm, üst yüz için ~18.4 mm'dir; lehimleme sonrası fazlalık uçları kesin.)
+
+--------------------------------------------------------------------------------
+3. SİMÜLASYON SONUÇLARI vs. SAHA TAHMİNİ & ÖLÇÜM PROSEDÜRÜ
+--------------------------------------------------------------------------------
+[A] CST Studio 2025 Tam Dalga Doğrulanmış Çekirdek Değerleri (0.035 mm Cu, 0 PEC):
+  - S11 / S22 (1.52–1.71 GHz): -11.5 ila -23.4 dB
+  - RHCP Kazanç:               8.92 – 9.99 dBic
+  - Axial Ratio (ideal besleme): 0.14 – 0.93 dB | F/B: 20.8 – 22.6 dB
+
+[B] Mühendislik Tahmini (Harici SMD Hibrit + Balun + Dikey Geçiş Eklendiğinde — Ölçümle Doğrulanmalıdır):
+  - Giriş S11 (Tek SMA):        <= -12 dB (tahmini)
+  - Gerçek Port İzolasyonu:     ~ -22 ila -30 dB (tahmini; ideal simülasyondaki -121 dB beklenmez)
+  - Tahmini Saha Kazancı:       8.0 – 9.2 dBic
+  - Tahmini Saha Axial Ratio:   1.2 – 2.2 dB
+
+VNA & Polarizasyon Ölçüm Prosedürü:
+  1. VNA (1.35–1.90 GHz) SOL kalibrasyonu sonrası açık alanda S11 <= -10 dB doğrulayın.
+  2. Axial Ratio (AR) doğrulaması: RTL-SDR ile uydu alımı tek başına AR kanıtlamaz;
+     gerçek AR ölçümü için verici/alıcı tarafında dönen lineer polarizasyonlu horn/dipol
+     ile (Spinning Linear Method) 360° döndürmede tepe-çukur (max-min dB) farkı ölçülmelidir.
+================================================================================

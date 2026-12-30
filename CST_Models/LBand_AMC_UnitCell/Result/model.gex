@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaGeometryFile version="20200202" creator="MatrixCalc">
+  <Components>
+    <Shape name="Components\AMC_UnitCell:AMC_Patch" id="1" visible="1" material="Copper_Annealed" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="1 2 3 4 5 6"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\AMC_UnitCell:AMC_Substrate" id="2" visible="1" material="FR4_Lossy" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="7 8 9 10 11 12"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+    <Shape name="Components\AMC_UnitCell:Ground_Cu" id="3" visible="1" material="Copper_Annealed" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="13 14 15 16 17 18"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+  </Components>
+  <Materials>
+    <Material name="air_0" priority="1">
+      <Drawstyle color="0.600000024 0.600000024 0.600000024" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="Copper_Annealed" priority="5">
+      <Drawstyle color="0 1 1" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="FR4_Lossy" priority="4">
+      <Drawstyle color="0.300000012 0.600000024 0.200000003" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="$NFSMaterial$" priority="2">
+      <Drawstyle color="0 1 1" transparency="0" linestrength="1"/>
+    </Material>
+  </Materials>
+  <Groups/>
+  <SimulationDomain min="-13.25 -13.25 -0.0350000001" max="13.25 13.25 49.6349983"/>
+  <MeshType type="HEX"/>
+  <HexMesh>
+    <Dimensions nx="18" ny="18" nz="29"/>
+    <MeshPlanesX values="-13.25 -12.720000000000001 -11.931919416174578 -10.7945685055818 -9.56826096593751 -8.1772089846853042 -6.044812311611401 -3.626887386966807 -1.2089624623222133 1.2089624623223769 3.6268873869668701 6.0448123116113672 8.1772089846852598 9.5682609659374709 10.794568505581745 11.931919416174537 12.720000000000001 13.25"/>
+    <MeshPlanesY values="-13.25 -12.720000000000001 -11.931919416174578 -10.7945685055818 -9.56826096593751 -8.1772089846853042 -6.044812311611401 -3.626887386966807 -1.2089624623222133 1.2089624623223769 3.6268873869668701 6.0448123116113672 8.1772089846852598 9.5682609659374709 10.794568505581745 11.931919416174537 12.720000000000001 13.25"/>
+    <MeshPlanesZ values="-0.035000000000000003 1.0782442924883044 2.1914885849766104 3.3047328774649163 4.5767473682642663 5.9816625432409198 7.0949068357292262 8.1772469774377505 9.0000000000000018 9.6000000000000014 10.482628577728994 11.671119641113677 12.884858578278877 14.300004907687809 16.43404584410186 18.805542569523151 21.177039294944446 23.548536020365741 25.920032745786955 28.291529471208165 30.663026196629378 33.034522922050591 35.406019647471794 37.777516372893011 40.149013098314221 42.520509823735431 44.892006549156953 47.263503274578476 49.634999999999998"/>
+    <SnappingPlanesX values="0 1 16 17"/>
+    <SnappingPlanesY values="0 1 16 17"/>
+    <SnappingPlanesZ values="0 8 9 28"/>
+  </HexMesh>
+  <UnitCell/>
+  <GeometryFile filename="3d.slm" type="slim" scale_factor_to_meter="0.001" subdomain_id=""/>
+</MetaGeometryFile>

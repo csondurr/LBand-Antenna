@@ -1,0 +1,13 @@
+{
+   "Author": "CEM",
+   "Comment": "",
+   "Last Problem Type": "High Frequency",
+   "Last Solver Type": "HF Time Domain",
+   "Last Solver Type Abb": "t",
+   "Mesh Cells": "181,632",
+   "Mesh Type": "Hexahedral",
+   "Modeler Unique ID": "5:lband_final_sota_sync_35um.cst?a0b921424579535294c713128f62ba7f?9319:numberofparameters=18:port=1>mode=1>zre=0>zim=0?port=2>mode=1>zre=0>zim=0:::r_st?pos_st_rad?pos_st?g_feed?w_dip_out?w_dip_in?l_dip?t_wall_fr4?h_wall?t_cu?h_rad_sub?h_rad_air?h_amc_sub?h_air?h_gnd_sub?w_patch?l_amc_pcb?l_ant",
+   "ProjectVersion": "'# MWS Version: Version 2025.0 - Aug 30 2024 - ACIS 34.0.1 -",
+   "Results": "Time Domain: S-Parameter",
+   "Version": "3"
+}

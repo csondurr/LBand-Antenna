@@ -1,0 +1,300 @@
+2026-12-30 21:46:57   Defined reference frequency for open boundary condition (1.625 GHz) is larger
+                      than the lowest relevant system frequency (monitor at 1.52 GHz).
+                      Please check the Settings for PML Boundary (Simulation > Settings > Boundary
+                      Conditions > Open Boundary) to ensure accurate monitor results for the lowest
+                      frequency of interest. More...
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:46:57   The following farfield monitor(s) have been adjusted to model box [-87.5387,
+                      87.5387, -85.4852, 85.4852, -2.95316, 21.3851]:
+                        farfield (f=1.52), farfield (f=1.575), farfield (f=1.615), farfield (f=1.66),
+                      farfield (f=1.71).
+                      For further information please check the page "Special Solver Parameters -
+                      Solver" in the Online Help.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:46:57   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:46:57   
+                      Solver started at: 2026-12-30 21:46:57 +0300
+
+                        Module:  Time Domain: S-Parameter (Win 64)
+                        Version: 2025.0 Release from 2024-08-30 (change 1315043)
+
+2026-12-30 21:46:57   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:46:57   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:46:57   ======================================================================
+                       Solver cycle: 1
+                      ======================================================================
+
+                      Stimulation at discrete port 1 
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:46:57   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:46:57   The dispersive material update [Automatic] will be performed using the "Standard" update schema
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:24   Virtual radius setting will not be considered for the distributed discrete port 1.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:24   Virtual radius setting will not be considered for the distributed discrete port 2.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:24   The following discrete edge ports are connected to metal material:
+                      	1, 2
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:25   Mesh statistics:
+
+                         Hexahedral mesh type: Perfect Boundary Approximation (PBA)
+                            Version: default
+
+                         Parallelization type: domain decomposition
+                            Number of parallel working threads: 2
+                            Number of calculation domains used: 4
+
+                         Used point accuracy enhancement value: 21.00%.
+                         Acceleration mode: CPU
+                         PBA fill limit: 95.83% (inverse)
+
+2026-12-30 21:47:30   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open, 4 Layer, depth 42.695 mm
+                        Xmax: expanded open, 4 Layer, depth 42.695 mm
+
+                        Ymin: expanded open, 4 Layer, depth 45.1696 mm
+                        Ymax: expanded open, 4 Layer, depth 45.1696 mm
+
+                        Zmin: expanded open, 4 Layer, depth 40.5747 mm
+                        Zmax: expanded open, 4 Layer, depth 45.7665 mm
+
+                        PML-Type: Convolution PML
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:30   Frequency settings: 
+
+                        Fmin:         1.35
+                        Fmax:         1.9
+                        Nfsteps(lin): 1001
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:30   Field update statistics:
+
+                        Number of components in total: 	990773
+                        Number of lossy metal components:	37132
+                        Number of disp. elements:		22440
+
+                      Subcycling state:      			Automatically deactivated
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:30   Port: 1
+
+2026-12-30 21:47:30     Discrete element, reference impedance = 50 Ohm
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:30   Port: 2
+
+2026-12-30 21:47:30     Discrete element, reference impedance = 50 Ohm
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:55   
+                      --------------------------------------------------------------------------------
+2026-12-30 21:47:55   Steady state energy criterion met, solver finished successfully.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:55   Frequency domain results normalized to default signal.
+
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:55   
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (kB)         Free physical memory (kB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        CAD preparation     14088                         4837700      4837700      
+                        Matrices calc.      218945                        4829101      4629882      
+                        Solver run total    141548                        4811356      4632368      
+                        ----------------------------------------------------------------------------
+
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+
+                        Hardware:
+                           Computer name:                 	DESKTOP-AOE2KSP 
+
+                           Number of CPU threads:               4
+                           Hardware info:                  	Hardware Accelerator Device not activated
+
+                        Number of mesh cells:             	159900
+                        Excitation duration:              	1.29256318e+001 ns 
+                        Calculation time for excitation:  	21 	s
+                        Number of calculated pulse widths:	1.05827 
+                        Steady state accuracy limit:      	-40	dB 
+                        Simulated number of time steps:   	6006 
+                        Maximum number of time steps:     	113505 
+                        Time step width:
+                           without subcycles:             	2.277531228e-003 ns
+                           used:                          	2.277531228e-003 ns
+
+                        CAD preparation time:             	1      	s
+                        Matrix calculation time:          	30 	s
+                        Solver setup time:                	2 	s
+                        Solver loop time:                 	22 	s
+                        Solver post-processing time:      	1 	s
+                                                          	------------
+                        Total solver time:                	56 	s
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:55   ======================================================================
+                       Solver cycle: 2
+                      ======================================================================
+
+                      Stimulation at discrete port 2 
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:55   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:55   The dispersive material update will be performed using the "Standard" update schema
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:56   Virtual radius setting will not be considered for the distributed discrete port 1.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:56   Virtual radius setting will not be considered for the distributed discrete port 2.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:47:56   The following discrete edge ports are connected to metal material:
+                      	1, 2
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:00   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open, 4 Layer, depth 42.695 mm
+                        Xmax: expanded open, 4 Layer, depth 42.695 mm
+
+                        Ymin: expanded open, 4 Layer, depth 45.1696 mm
+                        Ymax: expanded open, 4 Layer, depth 45.1696 mm
+
+                        Zmin: expanded open, 4 Layer, depth 40.5747 mm
+                        Zmax: expanded open, 4 Layer, depth 45.7665 mm
+
+                        PML-Type: Convolution PML
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:00   Frequency settings: 
+
+                        Fmin:         1.35
+                        Fmax:         1.9
+                        Nfsteps(lin): 1001
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:00   Field update statistics:
+
+                        Number of components in total: 	990773
+                        Number of lossy metal components:	37132
+                        Number of disp. elements:		22440
+
+                      Subcycling state:      			Automatically deactivated
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:00   Port: 1
+
+2026-12-30 21:48:00     Discrete element, reference impedance = 50 Ohm
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:00   Port: 2
+
+2026-12-30 21:48:00     Discrete element, reference impedance = 50 Ohm
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:24   
+                      --------------------------------------------------------------------------------
+2026-12-30 21:48:24   Steady state energy criterion met, solver finished successfully.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:24   Frequency domain results normalized to default signal.
+
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:24   
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (kB)         Free physical memory (kB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        CAD preparation     14088                         4837700      4837700      
+                        Matrices calc.      218945                        4829101      4629882      
+                        Solver run total    171452                        4810012      4753548      
+                        ----------------------------------------------------------------------------
+
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+
+                        Hardware:
+                           Computer name:                 	DESKTOP-AOE2KSP 
+
+                           Number of CPU threads:               4
+                           Hardware info:                  	Hardware Accelerator Device not activated
+
+                        Number of mesh cells:             	159900
+                        Excitation duration:              	1.29256318e+001 ns 
+                        Calculation time for excitation:  	21 	s
+                        Number of calculated pulse widths:	1.03114 
+                        Steady state accuracy limit:      	-40	dB 
+                        Simulated number of time steps:   	5852 
+                        Maximum number of time steps:     	113505 
+                        Time step width:
+                           without subcycles:             	2.277531228e-003 ns
+                           used:                          	2.277531228e-003 ns
+
+                        Reloading matrices:               	4 	s
+                        Solver setup time:                	2 	s
+                        Solver loop time:                 	21 	s
+                        Solver post-processing time:      	1 	s
+                                                          	------------
+                        Total solver time:                	28 	s
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:25   
+                        Total solver time (all cycles):      	84     	s  ( = 0 h, 1 m, 24 s )
+                        Solver initialization and clean-up:  	3      	s
+                                                             	------------
+                        Total simulation time:               	87     	s  ( = 0 h, 1 m, 27 s )
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:25   Solver finished at: 2026-12-30 21:48:25 +0300
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-30 21:48:28   Creating parametric 1D results for Run ID 1
+
+                      ------------------------------------------------------------------------------

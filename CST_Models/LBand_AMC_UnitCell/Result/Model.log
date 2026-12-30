@@ -1,0 +1,227 @@
+2026-12-30 20:22:56   Build version: 2025.0 Release from 2024-08-30 (change 1315043)
+
+2026-12-30 20:22:56   Starting adaptive port meshing.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:22:56   Mode calculation for port 1:
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:22:56   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:22:56   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:22:56   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:22:57   Using Generalized port mode solver.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:22:58     -------------------------------- F-Calc 1.6 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      TEM         377           8.98e-006     377           0.0
+                        ----------------------------------------------------------------------------
+
+2026-12-30 20:22:58   Pass 1 successfully completed. 
+2026-12-30 20:22:58   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:22:58   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:22:58   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:01     -------------------------------- F-Calc 1.6 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      TEM         377           9.62e-006     377           0.0
+                        ----------------------------------------------------------------------------
+
+2026-12-30 20:23:01   Pass 2 successfully completed. Delta (Line Imp.): 0.00%
+2026-12-30 20:23:01   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:01   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:01   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:04     -------------------------------- F-Calc 1.6 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      TEM         377           9.64e-006     377           0.0
+                        ----------------------------------------------------------------------------
+
+2026-12-30 20:23:04   Pass 3 successfully completed. Delta (Line Imp.): 0.00%
+2026-12-30 20:23:04   Adaptive port meshing finished. 
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:05   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:05   
+                      Solver started at: 2026-12-30 20:23:05 +0300
+
+                        Module:  Time Domain: S-Parameter (Win 64)
+                        Version: 2025.0 Release from 2024-08-30 (change 1315043)
+
+2026-12-30 20:23:05   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:05   
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:05   ======================================================================
+                       Solver cycle: 1
+                      ======================================================================
+
+                      Stimulation at port 1 (mode 1) 
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:05   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:05   The dispersive material update [Automatic] will be performed using the "Standard" update schema
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:09   Mesh statistics:
+
+                         Hexahedral mesh type: Perfect Boundary Approximation (PBA)
+                            Version: default
+
+                         Parallelization type: domain decomposition
+                            Number of parallel working threads: 1
+                            Number of calculation domains used: 1
+
+                         Used point accuracy enhancement value: 75.00%.
+                         Acceleration mode: CPU
+                         PBA fill limit: 99.00% (inverse)
+
+2026-12-30 20:23:09   *** Warning ***
+
+2026-12-30 20:23:09   Inhomogeneous material at open boundary detected. (The structure must be identical in the open boundary plane and the 
+                      next two mesh steps.)
+                      Location(s): zmin
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:09   Using Generalized port mode solver.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:10   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: electric
+                        Xmax: electric
+
+                        Ymin: magnetic
+                        Ymax: magnetic
+
+                        Zmin: open, 4 Layer, depth 4.45298 mm
+                        Zmax: open, 4 Layer, depth 9.48599 mm
+
+                        PML-Type: Convolution PML
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:10   Frequency settings: 
+
+                        Fmin:         1.2
+                        Fmax:         2
+                        Nfsteps(lin): 1001
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:10   Field update statistics:
+
+                        Number of components in total: 	52337
+                        Number of lossy metal components:	900
+                        Number of disp. elements:		964
+
+                      Subcycling state:      			Automatically deactivated
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:10   Waveguide boundaries:
+
+2026-12-30 20:23:10   Port: 1
+
+2026-12-30 20:23:10     -------------------------------- F-Calc 1.6 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      TEM         377           8.98e-006     377           0.0
+                        ----------------------------------------------------------------------------
+
+2026-12-30 20:23:13   
+                      --------------------------------------------------------------------------------
+2026-12-30 20:23:13   Steady state energy criterion met, solver finished successfully.
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:13   Frequency domain results normalized to default signal.
+
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:13   
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (kB)         Free physical memory (kB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        CAD preparation     13960                         6441856      6441856      
+                        Matrices calc.      57617                         6399414      6387695      
+                        Solver run total    45572                         6464972      6442588      
+                        ----------------------------------------------------------------------------
+
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+
+                        Hardware:
+                           Computer name:                 	DESKTOP-AOE2KSP 
+
+                           Number of CPU threads:               4
+                           Hardware info:                  	Hardware Accelerator Device not activated
+
+                        Number of mesh cells:             	8092
+                        Excitation duration:              	8.88637187e+000 ns 
+                        Calculation time for excitation:  	0 	s
+                        Number of calculated pulse widths:	1.02801 
+                        Steady state accuracy limit:      	-40	dB 
+                        Simulated number of time steps:   	7040 
+                        Maximum number of time steps:     	136964 
+                        Time step width:
+                           without subcycles:             	1.297620163e-003 ns
+                           used:                          	1.297620163e-003 ns
+
+                        CAD preparation time:             	0      	s
+                        Matrix calculation time:          	3 	s
+                        Solver setup time:                	2 	s
+                        Solver loop time:                 	1 	s
+                        Solver post-processing time:      	0 	s
+                                                          	------------
+                        Total solver time:                	6 	s
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:14   
+                        Adaptive port meshing time:          	9      	s
+                        Total solver time (all cycles):      	6      	s
+                        Solver initialization and clean-up:  	3      	s
+                                                             	------------
+                        Total simulation time:               	18     	s
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:14   Solver finished at: 2026-12-30 20:23:14 +0300
+
+
+
+                      ------------------------------------------------------------------------------
+2026-12-30 20:23:15   Creating parametric 1D results for Run ID 1
+
+                      ------------------------------------------------------------------------------

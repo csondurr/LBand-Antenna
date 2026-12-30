@@ -1,0 +1,99 @@
+{
+   "execution": {
+      "classname": "SMAPowerByEmagHPCFrame",
+      "libname": "SMAPowerByEmagUI"
+   },
+   "inputVariables": [
+      {
+         "name": "L_ant",
+         "type": "float",
+         "value": 168.0
+      },
+      {
+         "name": "L_amc_pcb",
+         "type": "float",
+         "value": 164.0
+      },
+      {
+         "name": "p_cell",
+         "type": "float",
+         "value": 26.5
+      },
+      {
+         "name": "w_patch",
+         "type": "float",
+         "value": 25.44
+      },
+      {
+         "name": "h_gnd_sub",
+         "type": "float",
+         "value": 1.0
+      },
+      {
+         "name": "h_air",
+         "type": "float",
+         "value": 9.0
+      },
+      {
+         "name": "h_amc_sub",
+         "type": "float",
+         "value": 0.8
+      },
+      {
+         "name": "h_rad_air",
+         "type": "float",
+         "value": 6.8
+      },
+      {
+         "name": "h_rad_sub",
+         "type": "float",
+         "value": 0.8
+      },
+      {
+         "name": "t_cu",
+         "type": "float",
+         "value": 0.2
+      },
+      {
+         "name": "h_wall",
+         "type": "float",
+         "value": 18.0
+      },
+      {
+         "name": "t_wall_fr4",
+         "type": "float",
+         "value": 0.8
+      },
+      {
+         "name": "L_dip",
+         "type": "float",
+         "value": 34.2
+      },
+      {
+         "name": "W_dip_in",
+         "type": "float",
+         "value": 4.2
+      },
+      {
+         "name": "W_dip_out",
+         "type": "float",
+         "value": 26.0
+      },
+      {
+         "name": "g_feed",
+         "type": "float",
+         "value": 2.0
+      },
+      {
+         "name": "pos_st",
+         "type": "float",
+         "value": 79.5
+      },
+      {
+         "name": "r_st",
+         "type": "float",
+         "value": 2.5
+      }
+   ],
+   "outputVariables": []
+}

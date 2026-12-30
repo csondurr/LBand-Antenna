@@ -1,0 +1,77 @@
+=========================================
+== CST Matrix Calculation Priority Log ==
+=========================================
+Priorities are sorted in ascending order beginning with the lowest priority
+ 
+Group | Shape-ID | ShapeName | Material | User-priority | 2D/3D-Geometry | Material-attributes | Shape-attributes | Feature-ID | Schemetype
+1 | 65 | </cst/Boundaries/> Low^X | $NFSMaterial$ | n/a | no | normal.vacuum. | boundary. | n/a | FIT_TD
+1 | 66 | </cst/Boundaries/> Low^Y | $NFSMaterial$ | n/a | no | normal.vacuum. | boundary. | n/a | FIT_TD
+1 | 67 | </cst/Boundaries/> Low^Z | $NFSMaterial$ | n/a | no | normal.vacuum. | boundary. | n/a | FIT_TD
+1 | 68 | </cst/Boundaries/> Up^X | $NFSMaterial$ | n/a | no | normal.vacuum. | boundary. | n/a | FIT_TD
+1 | 69 | </cst/Boundaries/> Up^Y | $NFSMaterial$ | n/a | no | normal.vacuum. | boundary. | n/a | FIT_TD
+1 | 70 | </cst/Boundaries/> Up^Z | $NFSMaterial$ | n/a | no | normal.vacuum. | boundary. | n/a | FIT_TD
+2 | 61 | </cst/Ports/> 1^t0 | Copper_Annealed | n/a | no | pec.surface-impedance. | edge-element.wire. | n/a | FIT_TD
+2 | 62 | </cst/Ports/> 1^t1 | Copper_Annealed | n/a | no | pec.surface-impedance. | edge-element.wire. | n/a | FIT_TD
+2 | 63 | </cst/Ports/> 2^t0 | Copper_Annealed | n/a | no | pec.surface-impedance. | edge-element.wire. | n/a | FIT_TD
+2 | 64 | </cst/Ports/> 2^t1 | Copper_Annealed | n/a | no | pec.surface-impedance. | edge-element.wire. | n/a | FIT_TD
+3 | 1 | AMC:AMC_FR4 | FR4_Lossy | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 39 | Cavity:Wall_Xneg_FR4 | FR4_Lossy | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 41 | Cavity:Wall_Xpos_FR4 | FR4_Lossy | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 43 | Cavity:Wall_Yneg_FR4 | FR4_Lossy | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 45 | Cavity:Wall_Ypos_FR4 | FR4_Lossy | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 50 | Mechanics:Standoff_Bot_-1_-1 | Nylon_PA66 | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 51 | Mechanics:Standoff_Bot_-1_1 | Nylon_PA66 | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 52 | Mechanics:Standoff_Bot_1_-1 | Nylon_PA66 | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 53 | Mechanics:Standoff_Bot_1_1 | Nylon_PA66 | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 54 | Mechanics:Standoff_Top_-1_-1 | Nylon_PA66 | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 55 | Mechanics:Standoff_Top_-1_1 | Nylon_PA66 | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 56 | Mechanics:Standoff_Top_1_-1 | Nylon_PA66 | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 57 | Mechanics:Standoff_Top_1_1 | Nylon_PA66 | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 58 | Radiator:Radiator_FR4 | FR4_Lossy | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+3 | 60 | Structure:Ground_FR4 | FR4_Lossy | n/a | yes | dispersive-mue.normal. | solid. | n/a | FIT_TD
+4 | 2 | AMC_Patches:AMC_P_0_0 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 3 | AMC_Patches:AMC_P_0_1 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 4 | AMC_Patches:AMC_P_0_2 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 5 | AMC_Patches:AMC_P_0_3 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 6 | AMC_Patches:AMC_P_0_4 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 7 | AMC_Patches:AMC_P_0_5 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 8 | AMC_Patches:AMC_P_1_0 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 9 | AMC_Patches:AMC_P_1_1 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 10 | AMC_Patches:AMC_P_1_2 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 11 | AMC_Patches:AMC_P_1_3 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 12 | AMC_Patches:AMC_P_1_4 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 13 | AMC_Patches:AMC_P_1_5 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 14 | AMC_Patches:AMC_P_2_0 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 15 | AMC_Patches:AMC_P_2_1 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 16 | AMC_Patches:AMC_P_2_2 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 17 | AMC_Patches:AMC_P_2_3 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 18 | AMC_Patches:AMC_P_2_4 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 19 | AMC_Patches:AMC_P_2_5 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 20 | AMC_Patches:AMC_P_3_0 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 21 | AMC_Patches:AMC_P_3_1 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 22 | AMC_Patches:AMC_P_3_2 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 23 | AMC_Patches:AMC_P_3_3 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 24 | AMC_Patches:AMC_P_3_4 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 25 | AMC_Patches:AMC_P_3_5 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 26 | AMC_Patches:AMC_P_4_0 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 27 | AMC_Patches:AMC_P_4_1 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 28 | AMC_Patches:AMC_P_4_2 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 29 | AMC_Patches:AMC_P_4_3 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 30 | AMC_Patches:AMC_P_4_4 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 31 | AMC_Patches:AMC_P_4_5 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 32 | AMC_Patches:AMC_P_5_0 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 33 | AMC_Patches:AMC_P_5_1 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 34 | AMC_Patches:AMC_P_5_2 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 35 | AMC_Patches:AMC_P_5_3 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 36 | AMC_Patches:AMC_P_5_4 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 37 | AMC_Patches:AMC_P_5_5 | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 38 | Cavity:Wall_Xneg_Cu | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 40 | Cavity:Wall_Xpos_Cu | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 42 | Cavity:Wall_Yneg_Cu | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 44 | Cavity:Wall_Ypos_Cu | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 46 | Dipole_X:Arm_Xneg | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 47 | Dipole_X:Arm_Xpos | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 48 | Dipole_Y:Arm_Yneg | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 49 | Dipole_Y:Arm_Ypos | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+4 | 59 | Structure:Ground_Cu | Copper_Annealed | n/a | yes | pec.surface-impedance. | solid. | n/a | FIT_TD
+=========================================

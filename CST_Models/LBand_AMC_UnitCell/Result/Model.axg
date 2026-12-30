@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry version="20170928" creator="modeler">
+  <Objects>
+    <Object name="Ports\port1 (AMC_TEM)" id="4">
+      <LineSet points="-13.25 -13.25 49.6349983 13.25 -13.25 49.6349983 13.25 13.25 49.6349983 -13.25 13.25 49.6349983 -13.25 -13.25 49.6349983" stripped="1" material="$PortMaterial$" text="1: AMC_TEM" short="1"/>
+    </Object>
+  </Objects>
+  <Materials/>
+  <Groups/>
+</CSTAuxiliaryGeometry>

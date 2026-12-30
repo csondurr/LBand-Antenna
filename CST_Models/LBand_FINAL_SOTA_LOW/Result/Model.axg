@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry version="20170928" creator="modeler">
+  <Objects>
+    <Object name="Ports\port1 (Balun_X_0deg)" id="1">
+      <Cone position="0 0 17.7000008" direction="2 0 0" dimension="10 10 10" material="$PortMaterial$" text="1: Balun_X_0deg" short="1"/>
+      <LineSet points="-1 0 17.7000008 1 0 17.7000008" stripped="1" material="$WireMaterial$"/>
+    </Object>
+    <Object name="Ports\port2 (Balun_Y_m90deg)" id="2">
+      <Cone position="0 0 16.7000008" direction="0 2 0" dimension="10 10 10" material="$PortMaterial$" text="2: Balun_Y_m90deg" short="2"/>
+      <LineSet points="0 -1 16.7000008 0 1 16.7000008" stripped="1" material="$WireMaterial$"/>
+    </Object>
+  </Objects>
+  <Materials/>
+  <Groups/>
+</CSTAuxiliaryGeometry>
