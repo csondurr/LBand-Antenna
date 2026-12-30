@@ -1,6 +1,10 @@
 # L-Band (1.52–1.71 GHz) Ultra-Low-Profile AMC RHCP Satellite Antenna
 
 <p align="center">
+  <img src="Plots/cover_prototype.png" alt="L-Band AMC RHCP Satellite Antenna Prototype" width="850"/>
+</p>
+
+<p align="center">
   <strong>Zero PEC • 100% Real Lossy FR-4 • Real 1 oz Annealed Copper • 4 Standard 2-Layer PCBs • 9.99 dBic Core / 8.66 dBic System Peak Gain</strong>
 </p>
 
